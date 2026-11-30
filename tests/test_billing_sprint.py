@@ -312,7 +312,7 @@ def test_reminder_inherits_primary_cc():
         "SP-2026-10-20", date(2026, 10, 20), date(2026, 11, 9), "body",
     )
     assert msg.to == ["abhirup.ghosh1@tcs.com"]
-    assert msg.cc == ["pranab.mukherjee@tcs.com", "timesheets@geeksoftconsulting.com", "vandana.c@geeksoft.eu"]
+    assert msg.cc == ["pranab.mukherjee@tcs.com", "timesheets@geeksoftconsulting.com", "vandana.c@geeksoft.eu", "ap.nl@geeksoftconsulting.com"]
     assert "[SP-2026-10-20]" in msg.subject
 
 
