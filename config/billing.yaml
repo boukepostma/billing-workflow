@@ -79,7 +79,7 @@ mail:
     subject: "Hours registration proposal - Sprint {sprint_start} - {sprint_end} [{ref}]"
   timesheet:
     to: ["abhirup.ghosh1@tcs.com"]
-    cc: ["pranab.mukherjee@tcs.com", "timesheets@geeksoftconsulting.com", "vandana.c@geeksoft.eu"]
+    cc: ["pranab.mukherjee@tcs.com", "timesheets@geeksoftconsulting.com", "vandana.c@geeksoft.eu", "ap.nl@geeksoftconsulting.com"]
     subject: "Timesheet for your approval - Sprint {sprint_start} - {sprint_end} [{ref}]"
   timesheet_reminder:
     to: []                           # defaults to timesheet.to
