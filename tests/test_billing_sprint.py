@@ -153,7 +153,7 @@ async def test_full_flow_with_signals(temporal_env):
         assert invoice_params.regels[0].omschrijving == "Sprint 29 sept - 19 okt"
         assert invoice_params.registration_ids[0] == "reg-2026-09-29"
         assert result["invoice"]["invoice_number"] == "2026-001"
-        assert SENT_INVOICES[0].to == ["timesheets@geeksoftconsulting.com"]
+        assert SENT_INVOICES[0].to == ["timesheets@geeksoftconsulting.com", "ap.nl@geeksoftconsulting.com"]
         assert SENT_INVOICES[0].cc == ["vandana.c@geeksoft.eu"]
         assert SENT_INVOICES[0].emailsjabloon == "02. EN - Eerste Factuur"
         assert result["paid"] is True
@@ -167,7 +167,7 @@ async def test_full_flow_with_signals(temporal_env):
         assert "pranab.mukherjee@tcs.com" in timesheet.cc
         assert timesheet.body.startswith("Hi,\n")
         reminder = next(m for m in SENT_MAILS if "Payment reminder" in m.subject)
-        assert reminder.to == ["timesheets@geeksoftconsulting.com"]
+        assert reminder.to == ["timesheets@geeksoftconsulting.com", "ap.nl@geeksoftconsulting.com"]
         assert reminder.cc == ["vandana.c@geeksoft.eu"]
         assert "2026-001" in reminder.subject
 

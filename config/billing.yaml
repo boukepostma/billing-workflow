@@ -86,7 +86,7 @@ mail:
     cc: []                           # defaults to timesheet.cc
     subject: "Reminder: timesheet approval - Sprint {sprint_start} - {sprint_end} [{ref}]"
   invoice:
-    to: ["timesheets@geeksoftconsulting.com"]
+    to: ["timesheets@geeksoftconsulting.com", "ap.nl@geeksoftconsulting.com"]
     cc: ["vandana.c@geeksoft.eu"]
     subject: "Invoice {invoice_number} - Sprint {sprint_start} - {sprint_end} [{ref}]"
   payment_reminder:
